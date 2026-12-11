@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=42"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dns-delegation-glue-validator"
+version = "1.0.0"
+description = "Deterministic DNS delegation, glue generation and convergence validator"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "Feedback Task Agent" }]
+keywords = ["dns", "delegation", "glue", "validation", "deterministic"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Topic :: Internet :: Name Service (DNS)",
+]
+dependencies = []
+
+[tool.setuptools]
+packages = ["dns_delegation_glue_validator"]
